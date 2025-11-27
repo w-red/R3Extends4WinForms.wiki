@@ -99,9 +99,12 @@ Extentions implement at BindingsCollectionR3Extends.
 ### [ButtonBase](https://learn.microsoft.com/dotnet/api/system.windows.forms.buttonbase)
 Extentions implement at ButtonBaseR3Extends.
 
-| Event                                                                                                     | AsObservable method           |
-| --------------------------------------------------------------------------------------------------------- | ----------------------------- |
-| [AutoSizeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.buttonbase.autosizechanged) | `AutoSizeChangedAsObservable` |
+| Event                                                                                                                                                | AsObservable method                    | Memo                                                                                                                     |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| [AutoSizeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.buttonbase.autosizechanged)                                            | `AutoSizeChangedAsObservable`          |                                                                                                                          |
+| [CommandCanExecuteChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.buttonbase.commandcanexecutechanged?view=windowsdesktop-10.0) | `CommandCanExecuteChangedAsObservable` | [NET7_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net70#data-binding-improvements-preview) |
+| [CommandChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.buttonbase.commandchanged)                                              | `CommandChangedAsObservable`           | [NET7_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net70#data-binding-improvements-preview) |
+| [CommandParameterChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.buttonbase.commandparameterchanged?view=windowsdesktop-10.0)   | `CommandParameterChanged`              | [NET7_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net70#data-binding-improvements-preview) |
 
 ### [Button](https://learn.microsoft.com/dotnet/api/system.windows.forms.button)
 Extentions implement at ButtonR3Extends.
@@ -173,76 +176,77 @@ Extentions implement at ControlBindingsCollectionR3Extends.
 ### [Control](https://learn.microsoft.com/dotnet/api/system.windows.forms.control)
 Extentions implement at ControlR3Extends.
 
-| Event                                                                                                                            | AsObservable method                        |
-| -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| [BackColorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.backcolorchanged)                         | `BackColorChangedAsObservable`             |
-| [BackgroundImageChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.backgroundimagechanged)             | `BackgroundImageChangedAsObservable`       |
-| [BackgroundImageLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.backgroundimagelayoutchanged) | `BackgroundImageLayoutChangedAsObservable` |
-| [BindingContextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.bindingcontextchanged)               | `BindingContextChangedAsObservable`        |
-| [CausesValidationChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.causesvalidationchanged)           | `CausesValidationChangedAsObservable`      |
-| [ChangeUICues](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.changeuicues)                                 | `ChangeUICuesAsObservable`                 |
-| [Click](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.click)                                               | `ClickAsObservable`                        |
-| [ClientSizeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.clientsizechanged)                       | `ClientSizeChangedAsObservable`            |
-| [ContextMenuStripChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.contextmenustripchanged)           | `ContextMenuStripChangedAsObservable`      |
-| [ControlAdded](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.controladded)                                 | `ControlAddedAsObservable`                 |
-| [ControlRemoved](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.controlremoved)                             | `ControlRemovedAsObservable`               |
-| [CursorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.cursorchanged)                               | `CursorChangedAsObservable`                |
-| [DockChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dockchanged)                                   | `DockChangedAsObservable`                  |
-| [DoubleClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.doubleclick)                                   | `DoubleClickAsObservable`                  |
-| [DpiChangedAfterParent](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dpichangedafterparent)               | `DpiChangedAfterParentAsObservable`        |
-| [DpiChangedBeforeParent](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dpichangedbeforeparent)             | `DpiChangedBeforeParentAsObservable`       |
-| [DragDrop](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dragdrop)                                         | `DragDropAsObservable`                     |
-| [DragEnter](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dragenter)                                       | `DragEnterAsObservable`                    |
-| [DragLeave](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dragleave)                                       | `DragLeaveAsObservable`                    |
-| [DragOver](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dragover)                                         | `DragOverAsObservable`                     |
-| [EnabledChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.enabledchanged)                             | `EnabledChangedAsObservable`               |
-| [Enter](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.enter)                                               | `EnterAsObservable`                        |
-| [FontChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.fontchanged)                                   | `FontChangedAsObservable`                  |
-| [ForeColorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.forecolorchanged)                         | `ForeColorChangedAsObservable`             |
-| [GiveFeedback](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.givefeedback)                                 | `GiveFeedbackAsObservable`                 |
-| [GotFocus](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.gotfocus)                                         | `GotFocusAsObservable`                     |
-| [HandleCreated](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.handlecreated)                               | `HandleCreatedAsObservable`                |
-| [HandleDestroyed](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.handledestroyed)                           | `HandleDestroyedAsObservable`              |
-| [HelpRequested](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.helprequested)                               | `HelpRequestedAsObservable`                |
-| [ImeModeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.imemodechanged)                             | `ImeModeChangedAsObservable`               |
-| [Invalidated](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.invalidated)                                   | `InvalidatedAsObservable`                  |
-| [KeyDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.keydown)                                           | `KeyDownAsObservable`                      |
-| [KeyPress](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.keypress)                                         | `KeyPressAsObservable`                     |
-| [KeyUp](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.keyup)                                               | `KeyUpAsObservable`                        |
-| [Layout](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.layout)                                             | `LayoutAsObservable`                       |
-| [Leave](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.leave)                                               | `LeaveAsObservable`                        |
-| [LocationChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.locationchanged)                           | `LocationChangedAsObservable`              |
-| [LostFocus](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.lostfocus)                                       | `LostFocusAsObservable`                    |
-| [MarginChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.marginchanged)                               | `MarginChangedAsObservable`                |
-| [MouseCaptureChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousecapturechanged)                   | `MouseCaptureChangedAsObservable`          |
-| [MouseClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mouseclick)                                     | `MouseClickAsObservable`                   |
-| [MouseDoubleClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousedoubleclick)                         | `MouseDoubleClickAsObservable`             |
-| [MouseDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousedown)                                       | `MouseDownAsObservable`                    |
-| [MouseEnter](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mouseenter)                                     | `MouseEnterAsObservable`                   |
-| [MouseHover](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousehover)                                     | `MouseHoverAsObservable`                   |
-| [MouseLeave](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mouseleave)                                     | `MouseLeaveAsObservable`                   |
-| [MouseMove](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousemove)                                       | `MouseMoveAsObservable`                    |
-| [MouseUp](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mouseup)                                           | `MouseUpAsObservable`                      |
-| [MouseWheel](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousewheel)                                     | `MouseWheelAsObservable`                   |
-| [Move](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.move)                                                 | `MoveAsObservable`                         |
-| [PaddingChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.paddingchanged)                             | `PaddingChangedAsObservable`               |
-| [Paint](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.paint)                                               | `PaintAsObservable`                        |
-| [ParentChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.parentchanged)                               | `ParentChangedAsObservable`                |
-| [PreviewKeyDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.previewkeydown)                             | `PreviewKeyDownAsObservable`               |
-| [QueryAccessibilityHelp](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.queryaccessibilityhelp)             | `QueryAccessibilityHelpAsObservable`       |
-| [QueryContinueDrag](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.querycontinuedrag)                       | `QueryContinueDragAsObservable`            |
-| [RegionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.regionchanged)                               | `RegionChangedAsObservable`                |
-| [Resize](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.resize)                                             | `ResizeAsObservable`                       |
-| [RightToLeftChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.righttoleftchanged)                     | `RightToLeftChangedAsObservable`           |
-| [SizeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.sizechanged)                                   | `SizeChangedAsObservable`                  |
-| [StyleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.stylechanged)                                 | `StyleChangedAsObservable`                 |
-| [SystemColorsChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.systemcolorschanged)                   | `SystemColorsChangedAsObservable`          |
-| [TabIndexChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.tabindexchanged)                           | `TabIndexChangedAsObservable`              |
-| [TabStopChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.tabstopchanged)                             | `TabStopChangedAsObservable`               |
-| [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.textchanged)                                   | `TextChangedAsObservable`                  |
-| [Validated](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.validated)                                       | `ValidatedAsObservable`                    |
-| [Validating](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.validating)                                     | `ValidatingAsObservable`                   |
-| [VisibleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.visiblechanged)                             | `VisibleChangedAsObservable`               |
+| Event                                                                                                                            | AsObservable method                        | Memo                                                                                                                     |
+| -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| [BackColorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.backcolorchanged)                         | `BackColorChangedAsObservable`             |                                                                                                                          |
+| [BackgroundImageChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.backgroundimagechanged)             | `BackgroundImageChangedAsObservable`       |                                                                                                                          |
+| [BackgroundImageLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.backgroundimagelayoutchanged) | `BackgroundImageLayoutChangedAsObservable` |                                                                                                                          |
+| [BindingContextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.bindingcontextchanged)               | `BindingContextChangedAsObservable`        |                                                                                                                          |
+| [CausesValidationChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.causesvalidationchanged)           | `CausesValidationChangedAsObservable`      |                                                                                                                          |
+| [ChangeUICues](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.changeuicues)                                 | `ChangeUICuesAsObservable`                 |                                                                                                                          |
+| [Click](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.click)                                               | `ClickAsObservable`                        |                                                                                                                          |
+| [ClientSizeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.clientsizechanged)                       | `ClientSizeChangedAsObservable`            |                                                                                                                          |
+| [ContextMenuStripChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.contextmenustripchanged)           | `ContextMenuStripChangedAsObservable`      |                                                                                                                          |
+| [ControlAdded](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.controladded)                                 | `ControlAddedAsObservable`                 |                                                                                                                          |
+| [ControlRemoved](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.controlremoved)                             | `ControlRemovedAsObservable`               |                                                                                                                          |
+| [CursorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.cursorchanged)                               | `CursorChangedAsObservable`                |                                                                                                                          |
+| [DataContextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.datacontextchanged)                     | `DataContextChangedAsObservable`           | [NET7_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net70#data-binding-improvements-preview) |
+| [DockChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dockchanged)                                   | `DockChangedAsObservable`                  |                                                                                                                          |
+| [DoubleClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.doubleclick)                                   | `DoubleClickAsObservable`                  |                                                                                                                          |
+| [DpiChangedAfterParent](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dpichangedafterparent)               | `DpiChangedAfterParentAsObservable`        |                                                                                                                          |
+| [DpiChangedBeforeParent](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dpichangedbeforeparent)             | `DpiChangedBeforeParentAsObservable`       |                                                                                                                          |
+| [DragDrop](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dragdrop)                                         | `DragDropAsObservable`                     |                                                                                                                          |
+| [DragEnter](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dragenter)                                       | `DragEnterAsObservable`                    |                                                                                                                          |
+| [DragLeave](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dragleave)                                       | `DragLeaveAsObservable`                    |                                                                                                                          |
+| [DragOver](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.dragover)                                         | `DragOverAsObservable`                     |                                                                                                                          |
+| [EnabledChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.enabledchanged)                             | `EnabledChangedAsObservable`               |                                                                                                                          |
+| [Enter](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.enter)                                               | `EnterAsObservable`                        |                                                                                                                          |
+| [FontChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.fontchanged)                                   | `FontChangedAsObservable`                  |                                                                                                                          |
+| [ForeColorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.forecolorchanged)                         | `ForeColorChangedAsObservable`             |                                                                                                                          |
+| [GiveFeedback](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.givefeedback)                                 | `GiveFeedbackAsObservable`                 |                                                                                                                          |
+| [GotFocus](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.gotfocus)                                         | `GotFocusAsObservable`                     |                                                                                                                          |
+| [HandleCreated](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.handlecreated)                               | `HandleCreatedAsObservable`                |                                                                                                                          |
+| [HandleDestroyed](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.handledestroyed)                           | `HandleDestroyedAsObservable`              |                                                                                                                          |
+| [HelpRequested](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.helprequested)                               | `HelpRequestedAsObservable`                |                                                                                                                          |
+| [ImeModeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.imemodechanged)                             | `ImeModeChangedAsObservable`               |                                                                                                                          |
+| [Invalidated](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.invalidated)                                   | `InvalidatedAsObservable`                  |                                                                                                                          |
+| [KeyDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.keydown)                                           | `KeyDownAsObservable`                      |                                                                                                                          |
+| [KeyPress](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.keypress)                                         | `KeyPressAsObservable`                     |                                                                                                                          |
+| [KeyUp](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.keyup)                                               | `KeyUpAsObservable`                        |                                                                                                                          |
+| [Layout](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.layout)                                             | `LayoutAsObservable`                       |                                                                                                                          |
+| [Leave](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.leave)                                               | `LeaveAsObservable`                        |                                                                                                                          |
+| [LocationChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.locationchanged)                           | `LocationChangedAsObservable`              |                                                                                                                          |
+| [LostFocus](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.lostfocus)                                       | `LostFocusAsObservable`                    |                                                                                                                          |
+| [MarginChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.marginchanged)                               | `MarginChangedAsObservable`                |                                                                                                                          |
+| [MouseCaptureChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousecapturechanged)                   | `MouseCaptureChangedAsObservable`          |                                                                                                                          |
+| [MouseClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mouseclick)                                     | `MouseClickAsObservable`                   |                                                                                                                          |
+| [MouseDoubleClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousedoubleclick)                         | `MouseDoubleClickAsObservable`             |                                                                                                                          |
+| [MouseDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousedown)                                       | `MouseDownAsObservable`                    |                                                                                                                          |
+| [MouseEnter](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mouseenter)                                     | `MouseEnterAsObservable`                   |                                                                                                                          |
+| [MouseHover](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousehover)                                     | `MouseHoverAsObservable`                   |                                                                                                                          |
+| [MouseLeave](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mouseleave)                                     | `MouseLeaveAsObservable`                   |                                                                                                                          |
+| [MouseMove](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousemove)                                       | `MouseMoveAsObservable`                    |                                                                                                                          |
+| [MouseUp](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mouseup)                                           | `MouseUpAsObservable`                      |                                                                                                                          |
+| [MouseWheel](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.mousewheel)                                     | `MouseWheelAsObservable`                   |                                                                                                                          |
+| [Move](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.move)                                                 | `MoveAsObservable`                         |                                                                                                                          |
+| [PaddingChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.paddingchanged)                             | `PaddingChangedAsObservable`               |                                                                                                                          |
+| [Paint](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.paint)                                               | `PaintAsObservable`                        |                                                                                                                          |
+| [ParentChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.parentchanged)                               | `ParentChangedAsObservable`                |                                                                                                                          |
+| [PreviewKeyDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.previewkeydown)                             | `PreviewKeyDownAsObservable`               |                                                                                                                          |
+| [QueryAccessibilityHelp](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.queryaccessibilityhelp)             | `QueryAccessibilityHelpAsObservable`       |                                                                                                                          |
+| [QueryContinueDrag](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.querycontinuedrag)                       | `QueryContinueDragAsObservable`            |                                                                                                                          |
+| [RegionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.regionchanged)                               | `RegionChangedAsObservable`                |                                                                                                                          |
+| [Resize](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.resize)                                             | `ResizeAsObservable`                       |                                                                                                                          |
+| [RightToLeftChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.righttoleftchanged)                     | `RightToLeftChangedAsObservable`           |                                                                                                                          |
+| [SizeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.sizechanged)                                   | `SizeChangedAsObservable`                  |                                                                                                                          |
+| [StyleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.stylechanged)                                 | `StyleChangedAsObservable`                 |                                                                                                                          |
+| [SystemColorsChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.systemcolorschanged)                   | `SystemColorsChangedAsObservable`          |                                                                                                                          |
+| [TabIndexChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.tabindexchanged)                           | `TabIndexChangedAsObservable`              |                                                                                                                          |
+| [TabStopChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.tabstopchanged)                             | `TabStopChangedAsObservable`               |                                                                                                                          |
+| [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.textchanged)                                   | `TextChangedAsObservable`                  |                                                                                                                          |
+| [Validated](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.validated)                                       | `ValidatedAsObservable`                    |                                                                                                                          |
+| [Validating](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.validating)                                     | `ValidatingAsObservable`                   |                                                                                                                          |
+| [VisibleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.visiblechanged)                             | `VisibleChangedAsObservable`               |                                                                                                                          |
 ### [CurrencyManager](https://learn.microsoft.com/dotnet/api/system.windows.forms.currencymanager)
 Extentions implement at CurrencyManagerR3Extends.
 
@@ -424,6 +428,7 @@ Extentions implement at ErrorProviderR3Extends.
 
 ### [FileDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.filedialog)
 Extentions implement at FileDialogR3Extends.
+
 | Event                                                                                   | AsObservable method  |
 | --------------------------------------------------------------------------------------- | -------------------- |
 | [FileOk](https://learn.microsoft.com/dotnet/api/system.windows.forms.filedialog.fileok) | `FileOkAsObservable` |
@@ -596,29 +601,31 @@ Extentions implement at ListControlR3Extends.
 ### [ListView](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview)
 Extentions implement at ListControlR3Extends.
 
-| Event                                                                                                                                       | AsObservable method                             |
-| ------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
-| [AfterLabelEdit](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.afterlabeledit)                                       | `AfterLabelEditAsObservable`                    |
-| [BeforeLabelEdit](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.beforelabeledit)                                     | `BeforeLabelEditAsObservable`                   |
-| [CacheVirtualItems](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.cachevirtualitems)                                 | `CacheVirtualItemsAsObservable`                 |
-| [ColumnClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.columnclick)                                             | `ColumnClickAsObservable`                       |
-| [ColumnReordered](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.columnreordered)                                     | `ColumnReorderedAsObservable`                   |
-| [ColumnWidthChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.columnwidthchanged)                               | `ColumnWidthChangedAsObservable`                |
-| [ColumnWidthChanging](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.columnwidthchanging)                             | `ColumnWidthChangingAsObservable`               |
-| [DrawColumnHeader](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.drawcolumnheader)                                   | `DrawColumnHeaderAsObservable`                  |
-| [DrawItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.drawitem)                                                   | `DrawItemAsObservable`                          |
-| [DrawSubItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.drawsubitem)                                             | `DrawSubItemAsObservable`                       |
-| [ItemActivate](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemactivate)                                           | `ItemActivateAsObservable`                      |
-| [ItemCheck](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemcheck)                                                 | `ItemCheckAsObservable`                         |
-| [ItemChecked](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemchecked)                                             | `ItemCheckedAsObservable`                       |
-| [ItemDrag](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemdrag)                                                   | `ItemDragAsObservable`                          |
-| [ItemMouseHover](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemmousehover)                                       | `ItemMouseHoverAsObservable`                    |
-| [ItemSelectionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemselectionchanged)                           | `ItemSelectionChangedAsObservable`              |
-| [RetrieveVirtualItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.retrievevirtualitem)                             | `RetrieveVirtualItemAsObservable`               |
-| [RightToLeftLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.righttoleftlayoutchanged)                   | `RightToLeftLayoutChangedAsObservable`          |
-| [SearchForVirtualItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.searchforvirtualitem)                           | `SearchForVirtualItemAsObservable`              |
-| [SelectedIndexChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.selectedindexchanged)                           | `SelectedIndexChangedAsObservable`              |
-| [VirtualItemsSelectionRangeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.virtualitemsselectionrangechanged) | `VirtualItemsSelectionRangeChangedAsObservable` |
+| Event                                                                                                                                       | AsObservable method                             | Memo                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| [AfterLabelEdit](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.afterlabeledit)                                       | `AfterLabelEditAsObservable`                    |                                                                                                            |
+| [BeforeLabelEdit](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.beforelabeledit)                                     | `BeforeLabelEditAsObservable`                   |                                                                                                            |
+| [CacheVirtualItems](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.cachevirtualitems)                                 | `CacheVirtualItemsAsObservable`                 |                                                                                                            |
+| [ColumnClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.columnclick)                                             | `ColumnClickAsObservable`                       |                                                                                                            |
+| [ColumnReordered](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.columnreordered)                                     | `ColumnReorderedAsObservable`                   |                                                                                                            |
+| [ColumnWidthChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.columnwidthchanged)                               | `ColumnWidthChangedAsObservable`                |                                                                                                            |
+| [ColumnWidthChanging](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.columnwidthchanging)                             | `ColumnWidthChangingAsObservable`               |                                                                                                            |
+| [DrawColumnHeader](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.drawcolumnheader)                                   | `DrawColumnHeaderAsObservable`                  |                                                                                                            |
+| [DrawItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.drawitem)                                                   | `DrawItemAsObservable`                          |                                                                                                            |
+| [DrawSubItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.drawsubitem)                                             | `DrawSubItemAsObservable`                       |                                                                                                            |
+| [GroupCollapsedStateChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.groupcollapsedstatechanged)               | `GroupCollapsedStateChangedAsObservable`        | [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#enhanced-controls) |
+| [GroupTaskLinkClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.grouptasklinkclick)                               | `GroupTaskLinkClickAsObservable`                | [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#enhanced-controls) |
+| [ItemActivate](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemactivate)                                           | `ItemActivateAsObservable`                      |                                                                                                            |
+| [ItemCheck](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemcheck)                                                 | `ItemCheckAsObservable`                         |                                                                                                            |
+| [ItemChecked](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemchecked)                                             | `ItemCheckedAsObservable`                       |                                                                                                            |
+| [ItemDrag](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemdrag)                                                   | `ItemDragAsObservable`                          |                                                                                                            |
+| [ItemMouseHover](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemmousehover)                                       | `ItemMouseHoverAsObservable`                    |                                                                                                            |
+| [ItemSelectionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.itemselectionchanged)                           | `ItemSelectionChangedAsObservable`              |                                                                                                            |
+| [RetrieveVirtualItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.retrievevirtualitem)                             | `RetrieveVirtualItemAsObservable`               |                                                                                                            |
+| [RightToLeftLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.righttoleftlayoutchanged)                   | `RightToLeftLayoutChangedAsObservable`          |                                                                                                            |
+| [SearchForVirtualItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.searchforvirtualitem)                           | `SearchForVirtualItemAsObservable`              |                                                                                                            |
+| [SelectedIndexChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.selectedindexchanged)                           | `SelectedIndexChangedAsObservable`              |                                                                                                            |
+| [VirtualItemsSelectionRangeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.virtualitemsselectionrangechanged) | `VirtualItemsSelectionRangeChangedAsObservable` |                                                                                                            |
 
 ### [MaskedTextBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.maskedtextbox)
 Extentions implement at MaskedTextBoxR3Extends.
@@ -667,10 +674,10 @@ Extentions implement at NotifyIconR3Extends.
 ### [NumericUpDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.numericupdown)
 Extentions implement at NumericUpDownR3Extends.
 
-| Event                                                                                                  | AsObservable method        |
-| ------------------------------------------------------------------------------------------------------ | -------------------------- |
-| [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.numericupdown.textchanged)   | `TextChangedAsObservable`  |
-| [ValueChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.numericupdown.valuechanged) | `ValueChangedAsObservable` |
+| Event                                                                                                  | AsObservable method        | Memo |
+| ------------------------------------------------------------------------------------------------------ | -------------------------- | ---- |
+| [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.numericupdown.textchanged)   | `TextChangedAsObservable`  |      |
+| [ValueChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.numericupdown.valuechanged) | `ValueChangedAsObservable` |      |
 
 ### [OpenFileDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.openfiledialog)
 Extentions implement at OpenFileDialogR3Extends.
@@ -837,6 +844,72 @@ Extentions implement at TableLayoutPanelR3Extends.
 | --------------------------------------------------------------------------------------------------- | ----------------------- |
 | [CellPaint](https://learn.microsoft.com/dotnet/api/system.windows.forms.tablelayoutpanel.cellpaint) | `CellPaintAsObservable` |
 
+### [TaskDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialog)
+Extentions implement at TaskDialogR3Extends.
+> [!CAUTION] 
+> [TaskDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialog) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
+
+| Event | AsObservable method |
+| ----- | ------------------- |
+| .     | .                   |
+
+### [TaskDialogButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogbutton)
+Extentions implement at TaskDialogButtonR3Extends.
+> [!CAUTION] 
+> [TaskDialogButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogbutton) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
+
+| Event                                                                                       | AsObservable method |
+| ------------------------------------------------------------------------------------------- | ------------------- |
+| [Click](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogbutton.click) | `ClickAsObervable`  |
+
+### [TaskDialogControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogcontrol)
+Extentions implement at TaskDialogControlR3Extends.
+> [!CAUTION] 
+> [TaskDialogControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogcontrol) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
+
+| Event | AsObservable method |
+| ----- | ------------------- |
+| .     | .                   |
+
+### [TaskDialogExpander](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogexpander)
+Extentions implement at TaskDialogExpanderR3Extends.
+> [!CAUTION] 
+> [TaskDialogExpander](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogexpander) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
+
+| Event                                                                                                             | AsObservable method           |
+| ----------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| [ExpandedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogexpander.expandedchanged) | `ExpandedChangedAsObservable` |
+
+### [TaskDialogPage](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage)
+Extentions implement at TaskDialogPageR3Extends.
+> [!CAUTION] 
+> [TaskDialogPage](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
+
+| Event                                                                                                 | AsObservable method       | Memo                                                                                                        |
+| ----------------------------------------------------------------------------------------------------- | ------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| [Created](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage.created)         | `CreatedAsObservable`     |                                                                                                             |
+| [Destroyed](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage.destroyed)     | `DestroyedAsObservable`   |                                                                                                             |
+| [HelpRequest](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage.helprequest) | `HelpRequestAsObservable` |                                                                                                             |
+| [LinkClicked](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage.linkclicked) | `LinkClickedAsObservable` | [NET8_0_OR_GREATER](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage.linkclicked) |
+
+### [TaskDialogRadioButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogradiobutton)
+Extentions implement at TaskDialogExpanderR3Extends.
+> [!CAUTION] 
+> [TaskDialogRadioButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogradiobutton) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
+
+| Event                                                                                                              | AsObservable method          |
+| ------------------------------------------------------------------------------------------------------------------ | ---------------------------- |
+| [CheckedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogradiobutton.checkedchanged) | `CheckedChangedAsObservable` |
+
+### [TaskDialogVerificationCheckBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogverificationcheckbox)
+Extentions implement at TaskDialogExpanderR3Extends.
+> [!CAUTION] 
+> [TaskDialogVerificationCheckBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogverificationcheckbox) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
+
+| Event                                                                                                                       | AsObservable method          |
+| --------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| [CheckedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogverificationcheckbox.checkedchanged) | `CheckedChangedAsObservable` |
+
 ### [TextBoxBase](https://learn.microsoft.com/dotnet/api/system.windows.forms.textboxbase)
 Extentions implement at TextBoxBaseR3Extends.
 
@@ -959,34 +1032,37 @@ Extentions implement at ToolStripDropDownR3Extends.
 ### [ToolStripItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem)
 Extentions implement at ToolStripItemR3Extends.
 
-| Event                                                                                                                      | AsObservable method                  |
-| -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
-| [AvailableChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.availablechanged)             | `AvailableChangedAsObservable`       |
-| [BackColorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.backcolorchanged)             | `BackColorChangedAsObservable`       |
-| [Click](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.click)                                   | `ClickAsObservable`                  |
-| [DisplayStyleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.displaystylechanged)       | `DisplayStyleChangedAsObservable`    |
-| [DoubleClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.doubleclick)                       | `DoubleClickAsObservable`            |
-| [DragDrop](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.dragdrop)                             | `DragDropAsObservable`               |
-| [DragEnter](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.dragenter)                           | `DragEnterAsObservable`              |
-| [DragLeave](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.dragleave)                           | `DragLeaveAsObservable`              |
-| [DragOver](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.dragover)                             | `DragOverAsObservable`               |
-| [EnabledChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.enabledchanged)                 | `EnabledChangedAsObservable`         |
-| [ForeColorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.forecolorchanged)             | `ForeColorChangedAsObservable`       |
-| [GiveFeedback](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.givefeedback)                     | `GiveFeedbackAsObservable`           |
-| [LocationChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.locationchanged)               | `LocationChangedAsObservable`        |
-| [MouseDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mousedown)                           | `MouseDownAsObservable`              |
-| [MouseEnter](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mouseenter)                         | `MouseEnterAsObservable`             |
-| [MouseHover](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mousehover)                         | `MouseHoverAsObservable`             |
-| [MouseLeave](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mouseleave)                         | `MouseLeaveAsObservable`             |
-| [MouseMove](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mousemove)                           | `MouseMoveAsObservable`              |
-| [MouseUp](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mouseup)                               | `MouseUpAsObservable`                |
-| [OwnerChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.ownerchanged)                     | `OwnerChangedAsObservable`           |
-| [Paint](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.paint)                                   | `PaintAsObservable`                  |
-| [QueryAccessibilityHelp](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.queryaccessibilityhelp) | `QueryAccessibilityHelpAsObservable` |
-| [QueryContinueDrag](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.querycontinuedrag)           | `QueryContinueDragAsObservable`      |
-| [RightToLeftChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.righttoleftchanged)         | `RightToLeftChangedAsObservable`     |
-| [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.textchanged)                       | `TextChangedAsObservable`            |
-| [VisibleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.visiblechanged)                 | `VisibleChangedAsObservable`         |
+| Event                                                                                                                          | AsObservable method                    | Memo                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| [AvailableChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.availablechanged)                 | `AvailableChangedAsObservable`         |                                                                                                                            |
+| [BackColorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.backcolorchanged)                 | `BackColorChangedAsObservable`         |                                                                                                                            |
+| [Click](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.click)                                       | `ClickAsObservable`                    |                                                                                                                            |
+| [CommandCanExecuteChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.commandcanexecutechanged) | `CommandCanExecuteChangedAsObservable` | [NET7_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net70#data-binding-improvements-preview) |
+| [CommandChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.commandchanged)                     | `CommandChangedAsObservable`           | [NET7_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net70#data-binding-improvements-preview) |
+| [CommandParameterChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.commandparameterchanged)   | `CommandParameterChangedAsObservable`  | [NET7_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net70#data-binding-improvements-preview) |
+| [DisplayStyleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.displaystylechanged)           | `DisplayStyleChangedAsObservable`      |                                                                                                                            |
+| [DoubleClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.doubleclick)                           | `DoubleClickAsObservable`              |                                                                                                                            |
+| [DragDrop](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.dragdrop)                                 | `DragDropAsObservable`                 |                                                                                                                            |
+| [DragEnter](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.dragenter)                               | `DragEnterAsObservable`                |                                                                                                                            |
+| [DragLeave](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.dragleave)                               | `DragLeaveAsObservable`                |                                                                                                                            |
+| [DragOver](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.dragover)                                 | `DragOverAsObservable`                 |                                                                                                                            |
+| [EnabledChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.enabledchanged)                     | `EnabledChangedAsObservable`           |                                                                                                                            |
+| [ForeColorChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.forecolorchanged)                 | `ForeColorChangedAsObservable`         |                                                                                                                            |
+| [GiveFeedback](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.givefeedback)                         | `GiveFeedbackAsObservable`             |                                                                                                                            |
+| [LocationChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.locationchanged)                   | `LocationChangedAsObservable`          |                                                                                                                            |
+| [MouseDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mousedown)                               | `MouseDownAsObservable`                |                                                                                                                            |
+| [MouseEnter](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mouseenter)                             | `MouseEnterAsObservable`               |                                                                                                                            |
+| [MouseHover](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mousehover)                             | `MouseHoverAsObservable`               |                                                                                                                            |
+| [MouseLeave](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mouseleave)                             | `MouseLeaveAsObservable`               |                                                                                                                            |
+| [MouseMove](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mousemove)                               | `MouseMoveAsObservable`                |                                                                                                                            |
+| [MouseUp](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.mouseup)                                   | `MouseUpAsObservable`                  |                                                                                                                            |
+| [OwnerChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.ownerchanged)                         | `OwnerChangedAsObservable`             |                                                                                                                            |
+| [Paint](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.paint)                                       | `PaintAsObservable`                    |                                                                                                                            |
+| [QueryAccessibilityHelp](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.queryaccessibilityhelp)     | `QueryAccessibilityHelpAsObservable`   |                                                                                                                            |
+| [QueryContinueDrag](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.querycontinuedrag)               | `QueryContinueDragAsObservable`        |                                                                                                                            |
+| [RightToLeftChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.righttoleftchanged)             | `RightToLeftChangedAsObservable`       |                                                                                                                            |
+| [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.textchanged)                           | `TextChangedAsObservable`              |                                                                                                                            |
+| [VisibleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.visiblechanged)                     | `VisibleChangedAsObservable`           |                                                                                                                            |
 
 ### [ToolStripMenuItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripmenuitem)
 Extentions implement at ToolStripMenuItemR3Extends.
