@@ -1,4 +1,4 @@
-# R3Extends4WinForms
+# R3Extends4WinForms API reference
 
 R3Extends4WinForms is the extension methods for [System.Windows.WinForms](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms) for [R3](https://github.com/Cysharp/R3).
 ## [System.Windows.Forms](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms) events from `AsObservable` method
