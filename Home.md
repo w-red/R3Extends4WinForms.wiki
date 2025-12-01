@@ -5,7 +5,7 @@ R3Extends4WinForms is the extension methods for [System.Windows.WinForms](https:
 The extension methods used in R3Extends are as follows:
 ```csharp
 /// Any event<AnyEventHandler> as Observable...
-public static Observable<AnyEventHandler> AnyEventAsObservable(this AnyClass ac, CancellationToken tkn = default)
+public Observable<AnyEventHandler> AnyEventAsObservable(CancellationToken tkn = default)
 ```
 You can use R3Extends4WinForms to extention methods *whole [System.Windows.WinForms](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms) events* as [R3](https://github.com/Cysharp/R3)'s `Observable`, to call `AnyEventAsObservable`.
 
