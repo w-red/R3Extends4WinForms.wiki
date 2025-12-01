@@ -7,31 +7,43 @@ The extension methods used in R3Extends are as follows:
 /// Any event<AnyEventHandler> as Observable...
 public Observable<AnyEventHandler> AnyEventAsObservable(CancellationToken tkn = default)
 ```
-You can use R3Extends4WinForms to extention methods *whole [System.Windows.WinForms](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms) events* as [R3](https://github.com/Cysharp/R3)'s `Observable`, to call `AnyEventAsObservable`.
+You can use R3Extends4WinForms to extension methods *whole [System.Windows.WinForms](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms) events* as [R3](https://github.com/Cysharp/R3)'s `Observable`, to call `AnyEventAsObservable`.
+
+### [Application](https://learn.microsoft.com/dotnet/api/system.windows.forms.application)
+Extensions implement at ApplicationR3Extends.
+| Event                                                                                                            | AsObservable method           |
+| ---------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| [ApplicationExit](https://learn.microsoft.com/dotnet/api/system.windows.forms.application.applicationexit) | `ApplicationExitAsObservable` |
+| [EnterThreadModal](https://learn.microsoft.com/dotnet/api/system.windows.forms.application.enterthreadmodal) | `EnterThreadModalAsObservable` |
+| [Idle](https://learn.microsoft.com/dotnet/api/system.windows.forms.application.idle) | `IdleAsObservable` |
+| [LeaveThreadModal](https://learn.microsoft.com/dotnet/api/system.windows.forms.application.leavethreadmodal) | `LeaveThreadModalAsObservable` |
+| [ThreadException](https://learn.microsoft.com/dotnet/api/system.windows.forms.application.threadexception) | `ThreadExceptionAsObservable` |
+| [ThreadExit](https://learn.microsoft.com/dotnet/api/system.windows.forms.application.threadexit) | `ThreadExitAsObservable` |
+
 
 ### [ApplicationContext](https://learn.microsoft.com/dotnet/api/system.windows.forms.applicationcontext)
-Extentions implement at ApplicationContextR3Extends.
+Extensions implement at ApplicationContextR3Extends.
 
 | Event                                                                                                   | AsObservable method      |
 | ------------------------------------------------------------------------------------------------------- | ------------------------ |
 | [ThreadExit](https://learn.microsoft.com/dotnet/api/system.windows.forms.applicationcontext.threadexit) | `ThreadExitAsObservable` |
 
 ### [AutoCompleteStringCollection](https://learn.microsoft.com/dotnet/api/system.windows.forms.autocompletestringcollection)
-Extentions implement AutoCompleteStringCollectionR3Extends.
+Extensions implement AutoCompleteStringCollectionR3Extends.
 
 | Event                                                                                                                           | AsObservable method             |
 | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
 | [CollectionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.autocompletestringcollection.collectionchanged) | `CollectionChangedAsObservable` |
 
 ### [AxHost](https://learn.microsoft.com/dotnet/api/system.windows.forms.axhost)
-Extentions implement at AxHostR3Extends.
+Extensions implement at AxHostR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [BindableComponent](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.bindablecomponent)
-Extentions implement at BindableComponentR3Extends.
+Extensions implement at BindableComponentR3Extends.
 > [!CAUTION] 
 > [BindableComponent](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.bindablecomponent) enabled at [NET7_OR_GREATER](https://devblogs.microsoft.com/dotnet/winforms-enhancements-in-dotnet-7/#databinding-improvements).
 
@@ -40,14 +52,14 @@ Extentions implement at BindableComponentR3Extends.
 | [BindingContextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindablecomponent.bindingcontextchanged) | `BindingContextChangedAsObervable` |
 
 ### [BindingContext](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingcontext)
-Extentions implement at BindingContextR3Extends.
+Extensions implement at BindingContextR3Extends.
 
 | Event                                                                                                                   | AsObservable method             |
 | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
 | [CollectionChanged](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.bindingcontext.collectionchanged) | `CollectionChangedAsObservable` |
 
 ### [BindingManagerBase](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingmanagerbase)
-Extentions implement at BindingManagerBaseR3Extends.
+Extensions implement at BindingManagerBaseR3Extends.
 
 | Event                                                                                                                   | AsObservable method              |
 | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
@@ -58,14 +70,14 @@ Extentions implement at BindingManagerBaseR3Extends.
 | [PositionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingmanagerbase.positionchanged)       | `PositionChangedAsObservable`    |
 
 ### [BindingNavigator](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingnavigator)
-Extentions implement at BindingNavigatorR3Extends.
+Extensions implement at BindingNavigatorR3Extends.
 
 | Event                                                                                                     | AsObservable method        |
 | --------------------------------------------------------------------------------------------------------- | -------------------------- |
 | [RefreshItems](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingnavigator.refreshitems) | `RefreshItemsAsObservable` |
 
 ### [Binding](https://learn.microsoft.com/dotnet/api/system.windows.forms.binding)
-Extentions implement at BindingR3Extends.
+Extensions implement at BindingR3Extends.
 
 | Event                                                                                                  | AsObservable method           |
 | ------------------------------------------------------------------------------------------------------ | ----------------------------- |
@@ -74,7 +86,7 @@ Extentions implement at BindingR3Extends.
 | [Parse](https://learn.microsoft.com/dotnet/api/system.windows.forms.binding.parse)                     | `ParseAsObservable`           |
 
 ### [BindingSource](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingsource)
-Extentions implement at BindingSourceR3Extends.
+Extensions implement at BindingSourceR3Extends.
 
 | Event                                                                                                              | AsObservable method              |
 | ------------------------------------------------------------------------------------------------------------------ | -------------------------------- |
@@ -89,7 +101,7 @@ Extentions implement at BindingSourceR3Extends.
 | [PositionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingsource.positionchanged)       | `PositionChangedAsObservable`    |
 
 ### [BindingsCollection](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingscollection)
-Extentions implement at BindingsCollectionR3Extends.
+Extensions implement at BindingsCollectionR3Extends.
 
 | Event                                                                                                                   | AsObservable method              |
 | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
@@ -97,7 +109,7 @@ Extentions implement at BindingsCollectionR3Extends.
 | [CollectionChanging](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingscollection.collectionchanging) | `CollectionChangingAsObservable` |
 
 ### [ButtonBase](https://learn.microsoft.com/dotnet/api/system.windows.forms.buttonbase)
-Extentions implement at ButtonBaseR3Extends.
+Extensions implement at ButtonBaseR3Extends.
 
 | Event                                                                                                                                                | AsObservable method                    | Memo                                                                                                                     |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
@@ -107,7 +119,7 @@ Extentions implement at ButtonBaseR3Extends.
 | [CommandParameterChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.buttonbase.commandparameterchanged?view=windowsdesktop-10.0)   | `CommandParameterChanged`              | [NET7_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net70#data-binding-improvements-preview) |
 
 ### [Button](https://learn.microsoft.com/dotnet/api/system.windows.forms.button)
-Extentions implement at ButtonR3Extends.
+Extensions implement at ButtonR3Extends.
 
 | Event                                                                                                   | AsObservable method            |
 | ------------------------------------------------------------------------------------------------------- | ------------------------------ |
@@ -115,7 +127,7 @@ Extentions implement at ButtonR3Extends.
 | [MouseDoubleClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.button.mousedoubleclick) | `MouseDoubleClickAsObservable` |
 
 ### [CheckBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.checkbox)
-Extentions implement at CheckBoxR3Extends.
+Extensions implement at CheckBoxR3Extends.
 
 | Event                                                                                                       | AsObservable method             |
 | ----------------------------------------------------------------------------------------------------------- | ------------------------------- |
@@ -124,7 +136,7 @@ Extentions implement at CheckBoxR3Extends.
 | [CheckedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.checkbox.checkedchanged)       | `CheckedChangedAsObservable`    |
 
 ### [CheckedListBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.checkedlistbox)
-Extentions implement at CheckedListBoxR3Extends.
+Extensions implement at CheckedListBoxR3Extends.
 
 | Event                                                                                               | AsObservable method      |
 | --------------------------------------------------------------------------------------------------- | ------------------------ |
@@ -133,7 +145,7 @@ Extentions implement at CheckedListBoxR3Extends.
 | [MouseClick](https://learn.microsoft.com/dotnet/api/system.windows.forms.checkedlistbox.mouseclick) | `MouseClickAsObservable` |
 
 ### [ComboBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.combobox)
-Extentions implement at ComboBoxR3Extends.
+Extensions implement at ComboBoxR3Extends.
 
 | Event                                                                                                                     | AsObservable method                    |
 | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
@@ -147,34 +159,34 @@ Extentions implement at ComboBoxR3Extends.
 | [TextUpdate](https://learn.microsoft.com/dotnet/api/system.windows.forms.combobox.textupdate)                             | `TextUpdateAsObservable`               |
 
 ### [CommonDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.commondialog)
-Extentions implement at CommonDialogR3Extends.
+Extensions implement at CommonDialogR3Extends.
 
 | Event                                                                                               | AsObservable method       |
 | --------------------------------------------------------------------------------------------------- | ------------------------- |
 | [HelpRequest](https://learn.microsoft.com/dotnet/api/system.windows.forms.commondialog.helprequest) | `HelpRequestAsObservable` |
 
 ### [Component](https://learn.microsoft.com/dotnet/api/system.componentmodel.component)
-Extentions implement at ComponentR3Extends.
+Extensions implement at ComponentR3Extends.
 
 | Event                                                                                       | AsObservable method    |
 | ------------------------------------------------------------------------------------------- | ---------------------- |
 | [Disposed](https://learn.microsoft.com/dotnet/api/system.componentmodel.component.disposed) | `DisposedAsObservable` |
 
 ### [ContainerControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.containercontrol)
-Extentions implement at ContainerControlR3Extends.
+Extensions implement at ContainerControlR3Extends.
 
 | Event                                                                                                                         | AsObservable method               |
 | ----------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
 | [AutoValidateChanged](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.containercontrol.autovalidatechanged) | `AutoValidateChangedAsObservable` |
 
 ### [ControlBindingsCollection](https://learn.microsoft.com/dotnet/api/system.windows.forms.controlbindingscollection)
-Extentions implement at ControlBindingsCollectionR3Extends.
+Extensions implement at ControlBindingsCollectionR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 ### [Control](https://learn.microsoft.com/dotnet/api/system.windows.forms.control)
-Extentions implement at ControlR3Extends.
+Extensions implement at ControlR3Extends.
 
 | Event                                                                                                                            | AsObservable method                        | Memo                                                                                                                     |
 | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
@@ -247,28 +259,32 @@ Extentions implement at ControlR3Extends.
 | [Validated](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.validated)                                       | `ValidatedAsObservable`                    |                                                                                                                          |
 | [Validating](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.validating)                                     | `ValidatingAsObservable`                   |                                                                                                                          |
 | [VisibleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.control.visiblechanged)                             | `VisibleChangedAsObservable`               |                                                                                                                          |
+
 ### [CurrencyManager](https://learn.microsoft.com/dotnet/api/system.windows.forms.currencymanager)
-Extentions implement at CurrencyManagerR3Extends.
+Extensions implement at CurrencyManagerR3Extends.
 
 | Event                                                                                                          | AsObservable method           |
 | -------------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | [ItemChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.currencymanager.itemchanged)         | `ItemChangedAsObservable`     |
 | [ListChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.currencymanager.listchanged)         | `ListChangedAsObservable`     |
 | [MetaDataChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.currencymanager.metadatachanged) | `MetaDataChangedAsObservable` |
+
 ### [DataGridViewCellCollection](https://learn.microsoft.com/dotnet/api/system.windows.forms.datagridviewcellcollection)
-Extentions implement at DataGridViewCellCollectionR3Extends.
+Extensions implement at DataGridViewCellCollectionR3Extends.
 
 | Event                                                                                                                         | AsObservable method             |
 | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
 | [CollectionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.datagridviewcellcollection.collectionchanged) | `CollectionChangedAsObservable` |
+
 ### [DataGridViewColumnCollection](https://learn.microsoft.com/dotnet/api/system.windows.forms.datagridviewcolumncollection)
-Extentions implement at DataGridViewColumnCollectionR3Extends.
+Extensions implement at DataGridViewColumnCollectionR3Extends.
 
 | Event                                                                                                                         | AsObservable method             |
 | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
 | [CollectionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.datagridviewcellcollection.collectionchanged) | `CollectionChangedAsObservable` |
+
 ### [DataGridView](https://learn.microsoft.com/dotnet/api/system.windows.forms.datagridview)
-Extentions implement at DataGridViewR3Extends.
+Extensions implement at DataGridViewR3Extends.
 
 | Event                                                                                                                                                     | AsObservable method                                  |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
@@ -394,14 +410,14 @@ Extentions implement at DataGridViewR3Extends.
 | [UserDeletingRow](https://learn.microsoft.com/dotnet/api/system.windows.forms.datagridview.userdeletingrow)                                               | `UserDeletingRowAsObservable`                        |
 
 ### [DataGridViewRowCollection](https://learn.microsoft.com/dotnet/api/system.windows.forms.datagridviewrowcollection)
-Extentions implement at DataGridViewRowCollectionR3Extends.
+Extensions implement at DataGridViewRowCollectionR3Extends.
 
 | Event                                                                                                                        | AsObservable method             |
 | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
 | [CollectionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.datagridviewrowcollection.collectionchanged) | `CollectionChangedAsObservable` |
 
 ### [DateTimePicker](https://learn.microsoft.com/dotnet/api/system.windows.forms.datetimepicker)
-Extentions implement at DateTimePickerR3Extends.
+Extensions implement at DateTimePickerR3Extends.
 
 | Event                                                                                                                           | AsObservable method                    |
 | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
@@ -413,42 +429,42 @@ Extentions implement at DateTimePickerR3Extends.
 | [ValueChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.datetimepicker.valuechanged)                         | `ValueChangedAsObservable`             |
 
 ### [DomainUpDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.domainupdown)
-Extentions implement at DomainUpDownR3Extends.
+Extensions implement at DomainUpDownR3Extends.
 
 | Event                                                                                                               | AsObservable method               |
 | ------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
 | [SelectedItemChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.domainupdown.selecteditemchanged) | `SelectedItemChangedAsObservable` |
 
 ### [ErrorProvider](https://learn.microsoft.com/dotnet/api/system.windows.forms.errorprovider)
-Extentions implement at ErrorProviderR3Extends.
+Extensions implement at ErrorProviderR3Extends.
 
 | Event                                                                                                              | AsObservable method              |
 | ------------------------------------------------------------------------------------------------------------------ | -------------------------------- |
 | [RightToLeftChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.errorprovider.righttoleftchanged) | `RightToLeftChangedAsObservable` |
 
 ### [FileDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.filedialog)
-Extentions implement at FileDialogR3Extends.
+Extensions implement at FileDialogR3Extends.
 
 | Event                                                                                   | AsObservable method  |
 | --------------------------------------------------------------------------------------- | -------------------- |
 | [FileOk](https://learn.microsoft.com/dotnet/api/system.windows.forms.filedialog.fileok) | `FileOkAsObservable` |
 
 ### [FolderBrowserDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.folderbrowserdialog)
-Extentions implement at FolderBrowserDialogR3Extends.
+Extensions implement at FolderBrowserDialogR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [FontDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.fontdialog)
-Extentions implement at FontDialogR3Extends.
+Extensions implement at FontDialogR3Extends.
 
 | Event                                                                                 | AsObservable method |
 | ------------------------------------------------------------------------------------- | ------------------- |
 | [Apply](https://learn.microsoft.com/dotnet/api/system.windows.forms.fontdialog.apply) | `ApplyAsObservable` |
 
 ### [Form](https://learn.microsoft.com/dotnet/api/system.windows.forms.form)
-Extentions implement at FormR3Extends.
+Extensions implement at FormR3Extends.
 
 | Event                                                                                                                 | AsObservable method                    | Memo                                                                                                                                              |
 | --------------------------------------------------------------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -475,8 +491,9 @@ Extentions implement at FormR3Extends.
 | [ResizeEnd](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.resizeend)                               | `ResizeEndAsObservable`                |                                                                                                                                                   |
 | [RightToLeftLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.righttoleftlayoutchanged) | `RightToLeftLayoutChangedAsObservable` |                                                                                                                                                   |
 | [Shown](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.shown)                                       | `ShownAsObservable`                    |                                                                                                                                                   |
+
 ### [GroupBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.groupbox)
-Extentions implement at GroupBoxR3Extends.
+Extensions implement at GroupBoxR3Extends.
 
 | Event                                                                                                     | AsObservable method            |
 | --------------------------------------------------------------------------------------------------------- | ------------------------------ |
@@ -496,7 +513,7 @@ Extentions implement at GroupBoxR3Extends.
 | [TabStopChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.groupbox.tabstopchanged)     | `TabStopChangedAsObservable`   |
 
 ### [HtmlDocument](https://learn.microsoft.com/dotnet/api/system.windows.forms.htmldocument)
-Extentions implement at HtmlDocumentR3Extends.
+Extensions implement at HtmlDocumentR3Extends.
 
 | Event                                                                                                             | AsObservable method              |
 | ----------------------------------------------------------------------------------------------------------------- | -------------------------------- |
@@ -512,7 +529,7 @@ Extentions implement at HtmlDocumentR3Extends.
 | [Stop](https://learn.microsoft.com/dotnet/api/system.windows.forms.htmldocument.stop)                             | `StopAsObservable`               |
 
 ### [HtmlElement](https://learn.microsoft.com/dotnet/api/system.windows.forms.htmlelement)
-Extentions implement at HtmlElementR3Extends.
+Extensions implement at HtmlElementR3Extends.
 
 | Event                                                                                              | AsObservable method       |
 | -------------------------------------------------------------------------------------------------- | ------------------------- |
@@ -537,7 +554,7 @@ Extentions implement at HtmlElementR3Extends.
 | [MouseUp](https://learn.microsoft.com/dotnet/api/system.windows.forms.htmlelement.mouseup)         | `MouseUpAsObservable`     |
 
 ### [HtmlWindow](https://learn.microsoft.com/dotnet/api/system.windows.forms.htmlwindow)
-Extentions implement at HtmlWindowR3Extends.
+Extensions implement at HtmlWindowR3Extends.
 
 | Event                                                                                         | AsObservable method     |
 | --------------------------------------------------------------------------------------------- | ----------------------- |
@@ -550,14 +567,14 @@ Extentions implement at HtmlWindowR3Extends.
 | [Unload](https://learn.microsoft.com/dotnet/api/system.windows.forms.htmlwindow.unload)       | `UnloadAsObservable`    |
 
 ### [ImageList](https://learn.microsoft.com/dotnet/api/system.windows.forms.imagelist)
-Extentions implement at ImageListR3Extends.
+Extensions implement at ImageListR3Extends.
 
 | Event                                                                                                  | AsObservable method          |
 | ------------------------------------------------------------------------------------------------------ | ---------------------------- |
 | [RecreateHandle](https://learn.microsoft.com/dotnet/api/system.windows.forms.imagelist.recreatehandle) | `RecreateHandleAsObservable` |
 
 ### [Label](https://learn.microsoft.com/dotnet/api/system.windows.forms.label)
-Extentions implement at LabelR3Extends.
+Extensions implement at LabelR3Extends.
 
 | Event                                                                                                  | AsObservable method            |
 | ------------------------------------------------------------------------------------------------------ | ------------------------------ |
@@ -565,7 +582,7 @@ Extentions implement at LabelR3Extends.
 | [TextAlignChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.label.textalignchanged) | `TextAlignChangedAsObservable` |
 
 ### [LinkLabel](https://learn.microsoft.com/dotnet/api/system.windows.forms.linklabel)
-Extentions implement at LinkLabelR3Extends.
+Extensions implement at LinkLabelR3Extends.
 
 | Event                                                                                                  | AsObservable method          |
 | ------------------------------------------------------------------------------------------------------ | ---------------------------- |
@@ -573,7 +590,7 @@ Extentions implement at LinkLabelR3Extends.
 | [TabStopChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.linklabel.tabstopchanged) | `TabStopChangedAsObservable` |
 
 ### [ListBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.listbox)
-Extentions implement at ListBoxR3Extends.
+Extensions implement at ListBoxR3Extends.
 
 | Event                                                                                                            | AsObservable method                |
 | ---------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -585,7 +602,7 @@ Extentions implement at ListBoxR3Extends.
 | [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listbox.textchanged)                   | `TextChangedAsObservable`          |
 
 ### [ListControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.listcontrol)
-Extentions implement at ListControlR3Extends.
+Extensions implement at ListControlR3Extends.
 
 | Event                                                                                                                        | AsObservable method                    |
 | ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
@@ -599,7 +616,7 @@ Extentions implement at ListControlR3Extends.
 | [ValueMemberChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listcontrol.valuememberchanged)             | `ValueMemberChangedAsObservable`       |
 
 ### [ListView](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview)
-Extentions implement at ListControlR3Extends.
+Extensions implement at ListControlR3Extends.
 
 | Event                                                                                                                                       | AsObservable method                             | Memo                                                                                                       |
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -628,7 +645,7 @@ Extentions implement at ListControlR3Extends.
 | [VirtualItemsSelectionRangeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.listview.virtualitemsselectionrangechanged) | `VirtualItemsSelectionRangeChangedAsObservable` |                                                                                                            |
 
 ### [MaskedTextBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.maskedtextbox)
-Extentions implement at MaskedTextBoxR3Extends.
+Extensions implement at MaskedTextBoxR3Extends.
 
 | Event                                                                                                                        | AsObservable method                   |
 | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
@@ -639,7 +656,7 @@ Extentions implement at MaskedTextBoxR3Extends.
 | [TypeValidationCompleted](https://learn.microsoft.com/dotnet/api/system.windows.forms.maskedtextbox.typevalidationcompleted) | `TypeValidationCompletedAsObservable` |
 
 ### [MenuStrip](https://learn.microsoft.com/dotnet/api/system.windows.forms.menustrip)
-Extentions implement at MenuStripR3Extends.
+Extensions implement at MenuStripR3Extends.
 
 | Event                                                                                                  | AsObservable method          |
 | ------------------------------------------------------------------------------------------------------ | ---------------------------- |
@@ -647,7 +664,7 @@ Extentions implement at MenuStripR3Extends.
 | [MenuDeactivate](https://learn.microsoft.com/dotnet/api/system.windows.forms.menustrip.menudeactivate) | `MenuDeactivateAsObservable` |
 
 ### [MonthCalendar](https://learn.microsoft.com/dotnet/api/system.windows.forms.monthcalendar)
-Extentions implement at MonthCalendarR3Extends.
+Extensions implement at MonthCalendarR3Extends.
 
 | Event                                                                                                                          | AsObservable method                    |
 | ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- |
@@ -656,7 +673,7 @@ Extentions implement at MonthCalendarR3Extends.
 | [RightToLeftLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.monthcalendar.righttoleftlayoutchanged) | `RightToLeftLayoutChangedAsObservable` |
 
 ### [NotifyIcon](https://learn.microsoft.com/dotnet/api/system.windows.forms.notifyicon)
-Extentions implement at NotifyIconR3Extends.
+Extensions implement at NotifyIconR3Extends.
 
 | Event                                                                                                         | AsObservable method             |
 | ------------------------------------------------------------------------------------------------------------- | ------------------------------- |
@@ -672,7 +689,7 @@ Extentions implement at NotifyIconR3Extends.
 | [MouseUp](https://learn.microsoft.com/dotnet/api/system.windows.forms.notifyicon.mouseup)                     | `MouseUpAsObservable`           |
 
 ### [NumericUpDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.numericupdown)
-Extentions implement at NumericUpDownR3Extends.
+Extensions implement at NumericUpDownR3Extends.
 
 | Event                                                                                                  | AsObservable method        | Memo |
 | ------------------------------------------------------------------------------------------------------ | -------------------------- | ---- |
@@ -680,21 +697,21 @@ Extentions implement at NumericUpDownR3Extends.
 | [ValueChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.numericupdown.valuechanged) | `ValueChangedAsObservable` |      |
 
 ### [OpenFileDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.openfiledialog)
-Extentions implement at OpenFileDialogR3Extends.
+Extensions implement at OpenFileDialogR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [Panel](https://learn.microsoft.com/dotnet/api/system.windows.forms.panel)
-Extentions implement at PanelR3Extends.
+Extensions implement at PanelR3Extends.
 
 | Event                                                                                                | AsObservable method           |
 | ---------------------------------------------------------------------------------------------------- | ----------------------------- |
 | [AutoSizeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.panel.autosizechanged) | `AutoSizeChangedAsObservable` |
 
 ### [PictureBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.picturebox)
-Extentions implement at PictureBoxR3Extends.
+Extensions implement at PictureBoxR3Extends.
 
 | Event                                                                                                             | AsObservable method               |
 | ----------------------------------------------------------------------------------------------------------------- | --------------------------------- |
@@ -703,28 +720,28 @@ Extentions implement at PictureBoxR3Extends.
 | [SizeModeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.picturebox.sizemodechanged)         | `SizeModeChangedAsObservable`     |
 
 ### [PrintPreviewControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.printpreviewcontrol)
-Extentions implement at PrintPreviewControlR3Extends.
+Extensions implement at PrintPreviewControlR3Extends.
 
 | Event                                                                                                                | AsObservable method            |
 | -------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
 | [StartPageChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.printpreviewcontrol.startpagechanged) | `StartPageChangedAsObservable` |
 
 ### [PrintPreviewDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.printpreviewdialog)
-Extentions implement at PrintPreviewDialogR3Extends.
+Extensions implement at PrintPreviewDialogR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [ProgressBar](https://learn.microsoft.com/dotnet/api/system.windows.forms.progressbar)
-Extentions implement at ProgressBarR3Extends.
+Extensions implement at ProgressBarR3Extends.
 
 | Event                                                                                                                        | AsObservable method                    |
 | ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
 | [RightToLeftLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.progressbar.righttoleftlayoutchanged) | `RightToLeftLayoutChangedAsObservable` |
 
 ### [PropertyGrid](https://learn.microsoft.com/dotnet/api/system.windows.forms.propertygrid)
-Extentions implement at PropertyGridR3Extends.
+Extensions implement at PropertyGridR3Extends.
 
 | Event                                                                                                                       | AsObservable method                   |
 | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
@@ -744,7 +761,7 @@ Extentions implement at PropertyGridR3Extends.
 | [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.propertygrid.textchanged)                         | `TextChangedAsObservable`             |
 
 ### [RadioButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.radiobutton)
-Extentions implement at RadioButtonR3Extends.
+Extensions implement at RadioButtonR3Extends.
 
 | Event                                                                                                          | AsObservable method             |
 | -------------------------------------------------------------------------------------------------------------- | ------------------------------- |
@@ -752,7 +769,7 @@ Extentions implement at RadioButtonR3Extends.
 | [CheckedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.radiobutton.checkedchanged)       | `CheckedChangedAsObservable`    |
 
 ### [RichTextBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.richtextbox)
-Extentions implement at RadioButtonR3Extends.
+Extensions implement at RadioButtonR3Extends.
 
 | Event                                                                                                      | AsObservable method           |
 | ---------------------------------------------------------------------------------------------------------- | ----------------------------- |
@@ -765,14 +782,14 @@ Extentions implement at RadioButtonR3Extends.
 | [Protected](https://learn.microsoft.com/dotnet/api/system.windows.forms.richtextbox.protected)             | `ProtectedAsObservable`       |
 
 ### [SaveFileDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.savefiledialog)
-Extentions implement at SaveFileDialogR3Extends.
+Extensions implement at SaveFileDialogR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [ScrollBar](https://learn.microsoft.com/dotnet/api/system.windows.forms.scrollbar)
-Extentions implement at ScrollBarR3Extends.
+Extensions implement at ScrollBarR3Extends.
 
 | Event                                                                                              | AsObservable method        |
 | -------------------------------------------------------------------------------------------------- | -------------------------- |
@@ -780,14 +797,14 @@ Extentions implement at ScrollBarR3Extends.
 | [ValueChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.scrollbar.valuechanged) | `ValueChangedAsObservable` |
 
 ### [ScrollableControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.scrollablecontrol)
-Extentions implement at ScrollableControlR3Extends.
+Extensions implement at ScrollableControlR3Extends.
 
 | Event                                                                                          | AsObservable method  |
 | ---------------------------------------------------------------------------------------------- | -------------------- |
 | [Scroll](https://learn.microsoft.com/dotnet/api/system.windows.forms.scrollablecontrol.scroll) | `ScrollAsObservable` |
 
 ### [SplitContainer](https://learn.microsoft.com/dotnet/api/system.windows.forms.splitcontainer)
-Extentions implement at SplitContainerR3Extends.
+Extensions implement at SplitContainerR3Extends.
 
 | Event                                                                                                                       | AsObservable method                  |
 | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
@@ -796,14 +813,14 @@ Extentions implement at SplitContainerR3Extends.
 | [SplitterMoving](https://learn.microsoft.com/dotnet/api/system.windows.forms.splitcontainer.splittermoving)                 | `SplitterMovingAsObservable`         |
 
 ### [SplitterPanel](https://learn.microsoft.com/dotnet/api/system.windows.forms.splitterpanel)
-Extentions implement at SplitterPanelR3Extends.
+Extensions implement at SplitterPanelR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [Splitter](https://learn.microsoft.com/dotnet/api/system.windows.forms.splitter)
-Extentions implement at SplitterR3Extends.
+Extensions implement at SplitterR3Extends.
 
 | Event                                                                                                 | AsObservable method          |
 | ----------------------------------------------------------------------------------------------------- | ---------------------------- |
@@ -811,14 +828,14 @@ Extentions implement at SplitterR3Extends.
 | [SplitterMoving](https://learn.microsoft.com/dotnet/api/system.windows.forms.splitter.splittermoving) | `SplitterMovingAsObservable` |
 
 ### [StatusStrip](https://learn.microsoft.com/dotnet/api/system.windows.forms.statusstrip)
-Extentions implement at StatusStripR3Extends.
+Extensions implement at StatusStripR3Extends.
 
 | Event                                                                                                    | AsObservable method          |
 | -------------------------------------------------------------------------------------------------------- | ---------------------------- |
 | [PaddingChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.statusstrip.paddingchanged) | `PaddingChangedAsObservable` |
 
 ### [TabControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.tabcontrol)
-Extentions implement at TabControlR3Extends.
+Extensions implement at TabControlR3Extends.
 
 | Event                                                                                                                       | AsObservable method                    |
 | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
@@ -831,21 +848,21 @@ Extentions implement at TabControlR3Extends.
 | [Selecting](https://learn.microsoft.com/dotnet/api/system.windows.forms.tabcontrol.selecting)                               | `SelectingAsObservable`                |
 
 ### [TabPage](https://learn.microsoft.com/dotnet/api/system.windows.forms.tabpage)
-Extentions implement at TabPageR3Extends.
+Extensions implement at TabPageR3Extends.
 
 | Event                                                                                          | AsObservable method       |
 | ---------------------------------------------------------------------------------------------- | ------------------------- |
 | [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.tabpage.textchanged) | `TextChangedAsObservable` |
 
 ### [TableLayoutPanel](https://learn.microsoft.com/dotnet/api/system.windows.forms.tablelayoutpanel)
-Extentions implement at TableLayoutPanelR3Extends.
+Extensions implement at TableLayoutPanelR3Extends.
 
 | Event                                                                                               | AsObservable method     |
 | --------------------------------------------------------------------------------------------------- | ----------------------- |
 | [CellPaint](https://learn.microsoft.com/dotnet/api/system.windows.forms.tablelayoutpanel.cellpaint) | `CellPaintAsObservable` |
 
 ### [TaskDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialog)
-Extentions implement at TaskDialogR3Extends.
+Extensions implement at TaskDialogR3Extends.
 > [!CAUTION] 
 > [TaskDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialog) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
 
@@ -854,7 +871,7 @@ Extentions implement at TaskDialogR3Extends.
 | .     | .                   |
 
 ### [TaskDialogButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogbutton)
-Extentions implement at TaskDialogButtonR3Extends.
+Extensions implement at TaskDialogButtonR3Extends.
 > [!CAUTION] 
 > [TaskDialogButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogbutton) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
 
@@ -863,7 +880,7 @@ Extentions implement at TaskDialogButtonR3Extends.
 | [Click](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogbutton.click) | `ClickAsObervable`  |
 
 ### [TaskDialogControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogcontrol)
-Extentions implement at TaskDialogControlR3Extends.
+Extensions implement at TaskDialogControlR3Extends.
 > [!CAUTION] 
 > [TaskDialogControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogcontrol) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
 
@@ -872,7 +889,7 @@ Extentions implement at TaskDialogControlR3Extends.
 | .     | .                   |
 
 ### [TaskDialogExpander](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogexpander)
-Extentions implement at TaskDialogExpanderR3Extends.
+Extensions implement at TaskDialogExpanderR3Extends.
 > [!CAUTION] 
 > [TaskDialogExpander](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogexpander) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
 
@@ -881,7 +898,7 @@ Extentions implement at TaskDialogExpanderR3Extends.
 | [ExpandedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogexpander.expandedchanged) | `ExpandedChangedAsObservable` |
 
 ### [TaskDialogPage](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage)
-Extentions implement at TaskDialogPageR3Extends.
+Extensions implement at TaskDialogPageR3Extends.
 > [!CAUTION] 
 > [TaskDialogPage](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
 
@@ -893,7 +910,7 @@ Extentions implement at TaskDialogPageR3Extends.
 | [LinkClicked](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage.linkclicked) | `LinkClickedAsObservable` | [NET8_0_OR_GREATER](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogpage.linkclicked) |
 
 ### [TaskDialogRadioButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogradiobutton)
-Extentions implement at TaskDialogExpanderR3Extends.
+Extensions implement at TaskDialogExpanderR3Extends.
 > [!CAUTION] 
 > [TaskDialogRadioButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogradiobutton) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
 
@@ -902,7 +919,7 @@ Extentions implement at TaskDialogExpanderR3Extends.
 | [CheckedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogradiobutton.checkedchanged) | `CheckedChangedAsObservable` |
 
 ### [TaskDialogVerificationCheckBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogverificationcheckbox)
-Extentions implement at TaskDialogExpanderR3Extends.
+Extensions implement at TaskDialogExpanderR3Extends.
 > [!CAUTION] 
 > [TaskDialogVerificationCheckBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogverificationcheckbox) enabled at [NET5_0_OR_GREATER](https://learn.microsoft.com/dotnet/desktop/winforms/whats-new/net50#new-controls).
 
@@ -911,7 +928,7 @@ Extentions implement at TaskDialogExpanderR3Extends.
 | [CheckedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.taskdialogverificationcheckbox.checkedchanged) | `CheckedChangedAsObservable` |
 
 ### [TextBoxBase](https://learn.microsoft.com/dotnet/api/system.windows.forms.textboxbase)
-Extentions implement at TextBoxBaseR3Extends.
+Extensions implement at TextBoxBaseR3Extends.
 
 | Event                                                                                                                | AsObservable method                |
 | -------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -925,28 +942,28 @@ Extentions implement at TextBoxBaseR3Extends.
 | [ReadOnlyChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.textboxbase.readonlychanged)           | `ReadOnlyChangedAsObservable`      |
 
 ### [TextBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.textbox)
-Extentions implement at TextBoxR3Extends.
+Extensions implement at TextBoxR3Extends.
 
 | Event                                                                                                    | AsObservable method            |
 | -------------------------------------------------------------------------------------------------------- | ------------------------------ |
 | [TextAlignChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.textbox.textalignchanged) | `TextAlignChangedAsObservable` |
 
 ### [ThreadExceptionDialog](https://learn.microsoft.com/dotnet/api/system.windows.forms.threadexceptiondialog)
-Extentions implement at ThreadExceptionDialogR3Extends.
+Extensions implement at ThreadExceptionDialogR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [Timer](https://learn.microsoft.com/dotnet/api/system.windows.forms.timer)
-Extentions implement at TimerR3Extends.
+Extensions implement at TimerR3Extends.
 
 | Event                                                                          | AsObservable method |
 | ------------------------------------------------------------------------------ | ------------------- |
 | [Tick](https://learn.microsoft.com/dotnet/api/system.windows.forms.timer.tick) | `TickAsObservable`  |
 
 ### [ToolStripButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripbutton)
-Extentions implement at ToolStripButtonR3Extends.
+Extensions implement at ToolStripButtonR3Extends.
 
 | Event                                                                                                              | AsObservable method             |
 | ------------------------------------------------------------------------------------------------------------------ | ------------------------------- |
@@ -954,7 +971,7 @@ Extentions implement at ToolStripButtonR3Extends.
 | [CheckedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripbutton.checkedchanged)       | `CheckedChangedAsObservable`    |
 
 ### [ToolStripComboBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripcombobox)
-Extentions implement at ToolStripComboBoxR3Extends.
+Extensions implement at ToolStripComboBoxR3Extends.
 
 | Event                                                                                                                      | AsObservable method                |
 | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -965,14 +982,14 @@ Extentions implement at ToolStripComboBoxR3Extends.
 | [TextUpdate](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripcombobox.textupdate)                     | `TextUpdateAsObservable`           |
 
 ### [ToolStripContainer](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripcontainer)
-Extentions implement at ToolStripContainerR3Extends.
+Extensions implement at ToolStripContainerR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [ToolStripControlHost](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripcontrolhost)
-Extentions implement at ToolStripControlHostR3Extends.
+Extensions implement at ToolStripControlHostR3Extends.
 
 | Event                                                                                                     | AsObservable method      |
 | --------------------------------------------------------------------------------------------------------- | ------------------------ |
@@ -987,14 +1004,14 @@ Extentions implement at ToolStripControlHostR3Extends.
 | [Validating](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripcontrolhost.validating) | `ValidatingAsObservable` |
 
 ### [ToolStripDropDownButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripdropdownbutton)
-Extentions implement at ToolStripDropDownButtonR3Extends.
+Extensions implement at ToolStripDropDownButtonR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [ToolStripDropDownItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripdropdownitem)
-Extentions implement at ToolStripDropDownItemR3Extends.
+Extensions implement at ToolStripDropDownItemR3Extends.
 
 | Event                                                                                                                        | AsObservable method               |
 | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
@@ -1004,7 +1021,7 @@ Extentions implement at ToolStripDropDownItemR3Extends.
 | [DropDownOpening](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripdropdownitem.dropdownopening)         | `DropDownOpeningAsObservable`     |
 
 ### [ToolStripDropDown](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripdropdown)
-Extentions implement at ToolStripDropDownR3Extends.
+Extensions implement at ToolStripDropDownR3Extends.
 
 | Event                                                                                                                                      | AsObservable method                        |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------ |
@@ -1030,7 +1047,7 @@ Extentions implement at ToolStripDropDownR3Extends.
 | [StyleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripdropdown.stylechanged)                                 | `StyleChangedAsObservable`                 |
 
 ### [ToolStripItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem)
-Extentions implement at ToolStripItemR3Extends.
+Extensions implement at ToolStripItemR3Extends.
 
 | Event                                                                                                                          | AsObservable method                    | Memo                                                                                                                       |
 | ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -1065,7 +1082,7 @@ Extentions implement at ToolStripItemR3Extends.
 | [VisibleChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripitem.visiblechanged)                     | `VisibleChangedAsObservable`           |                                                                                                                            |
 
 ### [ToolStripMenuItem](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripmenuitem)
-Extentions implement at ToolStripMenuItemR3Extends.
+Extensions implement at ToolStripMenuItemR3Extends.
 
 | Event                                                                                                                | AsObservable method             |
 | -------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
@@ -1073,7 +1090,7 @@ Extentions implement at ToolStripMenuItemR3Extends.
 | [CheckedChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripmenuitem.checkedchanged)       | `CheckedChangedAsObservable`    |
 
 ### [ToolStripPanel](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstrippanel)
-Extentions implement at ToolStripPanelR3Extends.
+Extensions implement at ToolStripPanelR3Extends.
 
 | Event                                                                                                         | AsObservable method           |
 | ------------------------------------------------------------------------------------------------------------- | ----------------------------- |
@@ -1081,14 +1098,14 @@ Extentions implement at ToolStripPanelR3Extends.
 | [RendererChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstrippanel.rendererchanged) | `RendererChangedAsObservable` |
 
 ### [ToolStripProgressBar](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripprogressbar)
-Extentions implement at ToolStripProgressBarR3Extends.
+Extensions implement at ToolStripProgressBarR3Extends.
 
 | Event                                                                                                                                 | AsObservable method                    |
 | ------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
 | [RightToLeftLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripprogressbar.righttoleftlayoutchanged) | `RightToLeftLayoutChangedAsObservable` |
 
 ### [ToolStrip](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstrip)
-Extentions implement at ToolStripR3Extends.
+Extensions implement at ToolStripR3Extends.
 
 | Event                                                                                                                    | AsObservable method                   |
 | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------- |
@@ -1107,7 +1124,7 @@ Extentions implement at ToolStripR3Extends.
 | [RendererChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstrip.rendererchanged)                 | `RendererChangedAsObservable`         |
 
 ### [ToolStripRenderer](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstriprenderer)
-Extentions implement at ToolStripRendererR3Extends.
+Extensions implement at ToolStripRendererR3Extends.
 
 | Event                                                                                                                                                        | AsObservable method                                 |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------- |
@@ -1133,14 +1150,14 @@ Extentions implement at ToolStripRendererR3Extends.
 | [RenderToolStripStatusLabelBackground](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstriprenderer.rendertoolstripstatuslabelbackground)   | `RenderToolStripStatusLabelBackgroundAsObservable`  |
 
 ### [ToolStripSeparator](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripseparator)
-Extentions implement at ToolStripSeparatorR3Extends.
+Extensions implement at ToolStripSeparatorR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [ToolStripSplitButton](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripsplitbutton)
-Extentions implement at ToolStripSplitButtonR3Extends.
+Extensions implement at ToolStripSplitButtonR3Extends.
 
 | Event                                                                                                                     | AsObservable method              |
 | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
@@ -1149,7 +1166,7 @@ Extentions implement at ToolStripSplitButtonR3Extends.
 | [DefaultItemChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripsplitbutton.defaultitemchanged) | `DefaultItemChangedAsObservable` |
 
 ### [ToolStripTextBox](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstriptextbox)
-Extentions implement at ToolStripTextBoxR3Extends.
+Extensions implement at ToolStripTextBoxR3Extends.
 
 | Event                                                                                                                           | AsObservable method                   |
 | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
@@ -1161,7 +1178,7 @@ Extentions implement at ToolStripTextBoxR3Extends.
 | [TextBoxTextAlignChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstriptextbox.textboxtextalignchanged) | `TextBoxTextAlignChangedAsObservable` |
 
 ### [ToolTip](https://learn.microsoft.com/dotnet/api/system.windows.forms.tooltip)
-Extentions implement at ToolTipR3Extends.
+Extensions implement at ToolTipR3Extends.
 
 | Event                                                                              | AsObservable method |
 | ---------------------------------------------------------------------------------- | ------------------- |
@@ -1169,7 +1186,7 @@ Extentions implement at ToolTipR3Extends.
 | [Popup](https://learn.microsoft.com/dotnet/api/system.windows.forms.tooltip.popup) | `PopupAsObservable` |
 
 ### [TrackBar](https://learn.microsoft.com/dotnet/api/system.windows.forms.trackbar)
-Extentions implement at TrackBarR3Extends.
+Extensions implement at TrackBarR3Extends.
 
 | Event                                                                                                                     | AsObservable method                    |
 | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
@@ -1179,7 +1196,7 @@ Extentions implement at TrackBarR3Extends.
 | [ValueChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.trackbar.valuechanged)                         | `ValueChangedAsObservable`             |
 
 ### [TreeView](https://learn.microsoft.com/dotnet/api/system.windows.forms.treeview)
-Extentions implement at TreeViewR3Extends.
+Extensions implement at TreeViewR3Extends.
 
 | Event                                                                                                                     | AsObservable method                    |
 | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
@@ -1201,7 +1218,7 @@ Extentions implement at TreeViewR3Extends.
 | [RightToLeftLayoutChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.treeview.righttoleftlayoutchanged) | `RightToLeftLayoutChangedAsObservable` |
 
 ### [UpDownBase](https://learn.microsoft.com/dotnet/api/system.windows.forms.updownbase)
-Extentions implement at UpDownBaseR3Extends.
+Extensions implement at UpDownBaseR3Extends.
 
 | Event                                                                                                                               | AsObservable method                        |
 | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
@@ -1214,7 +1231,7 @@ Extentions implement at UpDownBaseR3Extends.
 | [MouseMove](https://learn.microsoft.com/dotnet/api/system.windows.forms.updownbase.mousemove)                                       | `MouseMoveAsObservable`                    |
 
 ### [UserControl](https://learn.microsoft.com/dotnet/api/system.windows.forms.usercontrol)
-Extentions implement at UserControlR3Extends.
+Extensions implement at UserControlR3Extends.
 
 | Event                                                                                                              | AsObservable method               |
 | ------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
@@ -1224,21 +1241,21 @@ Extentions implement at UserControlR3Extends.
 | [TextChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.usercontrol.textchanged)                 | `TextChangedAsObservable`         |
 
 ### [VScrollBar](https://learn.microsoft.com/dotnet/api/system.windows.forms.vscrollbar)
-Extentions implement at VScrollBarR3Extends.
+Extensions implement at VScrollBarR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [WebBrowserBase](https://learn.microsoft.com/dotnet/api/system.windows.forms.webbrowserbase)
-Extentions implement at WebBrowserBaseR3Extends.
+Extensions implement at WebBrowserBaseR3Extends.
 
 | Event | AsObservable method |
 | ----- | ------------------- |
 | .     | .                   |
 
 ### [WebBrowser](https://learn.microsoft.com/dotnet/api/system.windows.forms.webbrowser)
-Extentions implement at WebBrowserR3Extends.
+Extensions implement at WebBrowserR3Extends.
 
 | Event                                                                                                                   | AsObservable method                  |
 | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
