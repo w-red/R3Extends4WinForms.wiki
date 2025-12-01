@@ -1,13 +1,13 @@
 # R3Extends4WinForms API reference
 
-R3Extends4WinForms is the extension methods for [System.Windows.WinForms](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms) for [R3](https://github.com/Cysharp/R3).
-## [System.Windows.Forms](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms) events from `AsObservable` method
+R3Extends4WinForms is the extension methods for [System.Windows.WinForms](https://learn.microsoft.com/dotnet/api/system.windows.forms) for [R3](https://github.com/Cysharp/R3).
+## [System.Windows.Forms](https://learn.microsoft.com/dotnet/api/system.windows.forms) events from `AsObservable` method
 The extension methods used in R3Extends are as follows:
 ```csharp
 /// Any event<AnyEventHandler> as Observable...
 public Observable<AnyEventHandler> AnyEventAsObservable(CancellationToken tkn = default)
 ```
-You can use R3Extends4WinForms to extension methods *whole [System.Windows.WinForms](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms) events* as [R3](https://github.com/Cysharp/R3)'s `Observable`, to call `AnyEventAsObservable`.
+You can use R3Extends4WinForms to extension methods *whole [System.Windows.WinForms](https://learn.microsoft.com/dotnet/api/system.windows.forms) events* as [R3](https://github.com/Cysharp/R3)'s `Observable`, to call `AnyEventAsObservable`.
 
 ### [Application](https://learn.microsoft.com/dotnet/api/system.windows.forms.application)
 Extensions implement at ApplicationR3Extends.
@@ -42,10 +42,10 @@ Extensions implement at AxHostR3Extends.
 | ----- | ------------------- |
 | .     | .                   |
 
-### [BindableComponent](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.bindablecomponent)
+### [BindableComponent](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindablecomponent)
 Extensions implement at BindableComponentR3Extends.
 > [!CAUTION] 
-> [BindableComponent](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.bindablecomponent) enabled at [NET7_OR_GREATER](https://devblogs.microsoft.com/dotnet/winforms-enhancements-in-dotnet-7/#databinding-improvements).
+> [BindableComponent](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindablecomponent) enabled at [NET7_OR_GREATER](https://devblogs.microsoft.com/dotnet/winforms-enhancements-in-dotnet-7/#databinding-improvements).
 
 | Event                                                                                                                        | AsObservable method                |
 | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -56,7 +56,7 @@ Extensions implement at BindingContextR3Extends.
 
 | Event                                                                                                                   | AsObservable method             |
 | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
-| [CollectionChanged](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.bindingcontext.collectionchanged) | `CollectionChangedAsObservable` |
+| [CollectionChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingcontext.collectionchanged) | `CollectionChangedAsObservable` |
 
 ### [BindingManagerBase](https://learn.microsoft.com/dotnet/api/system.windows.forms.bindingmanagerbase)
 Extensions implement at BindingManagerBaseR3Extends.
@@ -177,7 +177,7 @@ Extensions implement at ContainerControlR3Extends.
 
 | Event                                                                                                                         | AsObservable method               |
 | ----------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| [AutoValidateChanged](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.containercontrol.autovalidatechanged) | `AutoValidateChangedAsObservable` |
+| [AutoValidateChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.containercontrol.autovalidatechanged) | `AutoValidateChangedAsObservable` |
 
 ### [ControlBindingsCollection](https://learn.microsoft.com/dotnet/api/system.windows.forms.controlbindingscollection)
 Extensions implement at ControlBindingsCollectionR3Extends.
@@ -471,8 +471,8 @@ Extensions implement at FormR3Extends.
 | [Activated](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.activated)                               | `ActivatedAsObservable`                |                                                                                                                                                   |
 | [AutoSizeChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.autosizechanged)                   | `AutoSizeChangedAsObservable`          |                                                                                                                                                   |
 | [AutoValidateChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.autovalidatechanged)           | `AutoValidateChangedAsObservable`      |                                                                                                                                                   |
-| [Closed](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.form.closed)                               | `ClosedAsObservable`                   | [Closed is obsoleted at NET10_0_OR_GREATER](https://learn.microsoft.com/dotnet/core/compatibility/windows-forms/10.0/obsolete-apis#new-behavior)  |
-| [Closing](https://learn.microsoft.com/ja-jp/dotnet/api/system.windows.forms.form.closing)                             | `ClosingAsObservable`                  | [Closing is obsoleted at NET10_0_OR_GREATER](https://learn.microsoft.com/dotnet/core/compatibility/windows-forms/10.0/obsolete-apis#new-behavior) |
+| [Closed](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.closed)                               | `ClosedAsObservable`                   | [Closed is obsoleted at NET10_0_OR_GREATER](https://learn.microsoft.com/dotnet/core/compatibility/windows-forms/10.0/obsolete-apis#new-behavior)  |
+| [Closing](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.closing)                             | `ClosingAsObservable`                  | [Closing is obsoleted at NET10_0_OR_GREATER](https://learn.microsoft.com/dotnet/core/compatibility/windows-forms/10.0/obsolete-apis#new-behavior) |
 | [Deactivate](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.deactivate)                             | `DeactivateAsObservable`               |                                                                                                                                                   |
 | [DpiChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.dpichanged)                             | `DpiChangedAsObservable`               |                                                                                                                                                   |
 | [FormClosed](https://learn.microsoft.com/dotnet/api/system.windows.forms.form.formclosed)                             | `FormClosedAsObservable`               |                                                                                                                                                   |
