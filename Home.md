@@ -1116,6 +1116,19 @@ Extensions implement at [ToolStripItemR3Extends.cs](https://github.com/w-red/R3E
 
 Extensions implement at [ToolStripManagerR3Extends.cs](https://github.com/w-red/R3Extends4WinForms/tree/master/src/ToolStripManagerR3Extends.cs).
 
+> [!NOTE]
+> `RendererChanged` event is static event.
+> So `RendererChangedAsObservable` method is static method.
+> 
+> Usage:
+>
+> ```csharp
+> ToolStripManagerR3Extends.RendererChangedAsObservable().Subscribe(_ =>
+> {
+>     // do something
+> });
+> ```
+
 | Event | AsObservable method | 472 | Net6 | Net8 | Net10 |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | [RendererChanged](https://learn.microsoft.com/dotnet/api/system.windows.forms.toolstripmanager.rendererchanged) | `RendererChangedAsObservable` | ✅ | ✅ | ✅ | ✅ |
